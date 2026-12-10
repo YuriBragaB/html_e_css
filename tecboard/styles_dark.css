@@ -1,0 +1,164 @@
+/* Pegando Fontes */
+@font-face {
+    font-family: "Unbounded";
+    src: url("fonts/Unbounded-Bold.ttf")
+    format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("fonts/Poppins-Regular.ttf")
+    format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Reset */
+* 
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo desktop */
+html, body {
+  overflow: hidden;
+  height: 100%;
+}
+
+body
+{
+    background-color: #0E1014;
+    color: #FFFFFF;
+}
+
+h1 
+{
+    height: 158px;
+    width: 792px;
+    padding-bottom: 24px;
+    font-size: 64px;
+    font-family: "Unbounded", sans-serif;
+    text-align: center;
+    margin: 60px auto 0px auto;
+}
+
+h1 span
+{
+    text-align: center;
+    padding-left: 3%;
+    color: #9747FF;
+}
+
+p 
+{
+    font-family: "Poppins", sans-serif;
+    font-weight: 24px;
+    text-align: center;
+    width: 792px;
+    margin: 24px auto 40px auto;
+}
+
+main a 
+{
+    color: #FFFFFF;
+    font-size: 24px;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    background-color: #9747FF;
+    width: 340px;
+    height: 66px;
+    display: block;
+    text-align: center;
+    line-height: 66px;
+    border-radius: 36px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 64px;
+}
+
+main a:hover
+{
+    background-color: #8233e8;
+}
+
+main img 
+{
+    display: block;
+    width: 792px;
+    height: 446px;
+    margin: 0px auto;
+}
+
+.logo_caixa
+{
+    margin: 75px 0px 0px 360px;    
+}
+
+.modo_caixa
+{
+    margin-left: 950px;    
+}
+
+@media(max-width: 768px) 
+{
+    .logo_caixa{
+        margin: 65px 0px 0px 60px;    
+    }
+
+    .modo_caixa{
+        margin-left: 398px;    
+    }
+
+    main img {
+        width: 659px;
+    }
+
+    p {
+        width: 648px;
+
+    }
+
+    h1 {
+        width: 648px;
+    }
+}
+
+@media(max-width: 375px) 
+{
+    .logo_caixa{
+        margin: 32px 0px 0px 16px;    
+    }
+
+    .modo_caixa{
+        margin-left: 92px;    
+    }
+
+    main img {
+        width: 341px;
+        height: 230px;
+    }
+
+    p {
+        width: 341px;
+        height: 120px;
+        font-size: 20px;
+
+    }
+
+    main a{
+        font-size: 20px;
+        width: 251px ;
+    }
+
+    h1 {
+        width: 341px;
+        height: 150px;
+        font-size: 40px;
+    }
+}
